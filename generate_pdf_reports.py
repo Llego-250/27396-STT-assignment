@@ -15,7 +15,7 @@ STUDENT_ID = "27396"
 COURSE_NAME = "STT Group-E"
 LANGUAGE = "Java 17"
 TEST_FRAMEWORK = "JUnit 5"
-GITHUB_LINK = "https://github.com/your-username/your-repo"  # TODO: replace with your repo URL
+GITHUB_LINK = "https://github.com/Llego-250/27396-STT-assignment"  # TODO: replace with your repo URL
 
 # Logo file must be in the same folder as this script
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
